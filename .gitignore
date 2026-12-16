@@ -1,0 +1,15 @@
+# secrets
+.env
+
+# environment
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# editors / OS
+.vscode/
+.idea/
+.DS_Store
+desktop.ini
+~$*
