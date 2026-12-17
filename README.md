@@ -39,12 +39,13 @@ Commit the CSV files in `data/` once, so that everyone works with the same data.
 
 ## To do
 
-- [ ] Choose a channel or playlist (a few hundred videos or more)
-- [ ] Download and commit the data
+- [x] Question: What makes a business pitch popular on YouTube? Evidence from Shark Tank
+- [x] Playlist: https://www.youtube.com/playlist?list=PLd5Z1CCkFEeZfaEQvng1CyxxHoafMmaMC
+- [x] Download and commit the data
 - [ ] 01: charts and findings
 - [ ] 02: linear regression and interpretation
 - [ ] 03: classification and interpretation
-- [ ] Optional: Random Forest
+- [ ] 03: random forest interpretation
 - [ ] 5-minute presentation
 - [ ] Email the project by 20 December
 
