@@ -33,6 +33,7 @@ Commit the CSV files in `data/` once, so that everyone works with the same data.
 |---|---|
 | `src/fetch_data.py` | 1-2: download through the API |
 | `src/features.py` | 3-6: cleaning, sentiment, TF-IDF, merged dataset |
+| `notebooks/00_data_and_text_analysis.ipynb` | Part 1: introduction, data collection, preprocessing, sentiment, TF-IDF (with interpretation) |
 | `notebooks/01_exploration.ipynb` | 7: visualization |
 | `notebooks/02_linear_regression.ipynb` | 8: linear regression |
 | `notebooks/03_classification.ipynb` | 9-12: logistic regression, decision tree, confusion matrices, ROC-AUC |
